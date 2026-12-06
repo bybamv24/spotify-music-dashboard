@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1ED760"/><stop offset="1" stop-color="#0B3020"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop stop-color="#65F59A" stop-opacity=".8"/><stop offset="1" stop-color="#1ED760" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="720" height="420" rx="34" fill="#101A14"/>
+<circle cx="560" cy="100" r="210" fill="url(#glow)" opacity=".55"/>
+<circle cx="360" cy="210" r="145" fill="url(#bg)" opacity=".95"/>
+<circle cx="360" cy="210" r="112" fill="#101A14"/>
+<circle cx="360" cy="210" r="78" fill="#1ED760" opacity=".18"/>
+<circle cx="360" cy="210" r="18" fill="#1ED760"/>
+<g fill="none" stroke="#1ED760" stroke-width="9" stroke-linecap="round">
+  <path d="M75 290 C115 210 145 210 180 290 S245 370 280 290"/>
+  <path d="M440 305 C475 220 510 220 545 305 S615 390 650 305"/>
+  <path d="M85 105 C110 65 135 65 160 105 S210 145 235 105"/>
+</g>
+<g fill="#F5F7F6" opacity=".92">
+  <circle cx="110" cy="75" r="7"/><circle cx="610" cy="350" r="9"/>
+  <circle cx="650" cy="95" r="5"/><circle cx="280" cy="65" r="6"/>
+</g>
+<g fill="#1ED760">
+  <rect x="500" y="45" width="10" height="42" rx="5" transform="rotate(25 505 66)"/>
+  <rect x="520" y="35" width="10" height="52" rx="5" transform="rotate(25 525 61)"/>
+  <rect x="185" y="325" width="10" height="42" rx="5" transform="rotate(-20 190 346)"/>
+</g>
+<text x="52" y="390" fill="#A7B2AC" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">MUSIC • DATA • DISCOVERY</text>
+</svg>
